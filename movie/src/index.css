@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+*{font-family: 'poppins', sans-serif;box-sizing: border-box;}
+body, nav, nav a,
+input,button, input::placeholder {
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+nav a.active{
+    color: black;
+    animation: blink 2s linear infinite;
+}
+.dark a.active{
+    color: white;
+    animation: blink 2s linear infinite;
+}
+
+@keyframes blink{
+    0%{opacity: .5;}
+    50%{opacity: 1;}
+    100%{opacity: .5;}
+}
